@@ -14,10 +14,7 @@ plugins: []
 title: "TAD - Torneos y Academias Deportivas"
 avatar: "./images/logo.jpg"
 name: "TAD"
-tagline: >-
-  <span style="display: block; text-align: center; font-size: 1.15rem; font-weight: 500;">
-    Torneos y academias deportivas
-  </span>
+tagline: "Torneos y academias deportivas"
 
 # -----------------------------------------------------------------------------
 # Links
