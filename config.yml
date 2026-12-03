@@ -22,7 +22,7 @@ tagline: "Torneos y academias deportivas"
 links:
   - link:
       icon: ""
-      text: "<img src='./images/ball.webp' alt='' style='width: 24px; height: 24px; object-fit: contain; margin-right: 10px; vertical-align: middle;'> LIGA PERUANA DE CAMPEONES OFICIAL"
+      text: "<img src='./images/ball.webp' alt='' style='width: 24px; height: 24px; object-fit: contain; flex-shrink: 0;'><span>LIGA PERUANA DE CAMPEONES OFICIAL</span>"
       url: "https://www.facebook.com/share/1HsqvQPyXz/"
       alt: "LIGA PERUANA DE CAMPEONES OFICIAL"
       title: "LIGA PERUANA DE CAMPEONES OFICIAL"
@@ -30,7 +30,7 @@ links:
 
   - link:
       icon: ""
-      text: "<img src='./images/ball.webp' alt='' style='width: 24px; height: 24px; object-fit: contain; margin-right: 10px; vertical-align: middle;'> LIGA PERUANA DE CAMPEONES - COPA FEDERATIVA TAD"
+      text: "<img src='./images/ball.webp' alt='' style='width: 24px; height: 24px; object-fit: contain; flex-shrink: 0;'><span>LIGA PERUANA DE CAMPEONES - COPA FEDERATIVA TAD</span>"
       url: "https://www.facebook.com/share/1Ccwck1CLL/"
       alt: "LIGA PERUANA DE CAMPEONES - COPA FEDERATIVA TAD"
       title: "LIGA PERUANA DE CAMPEONES - COPA FEDERATIVA TAD"
@@ -38,7 +38,7 @@ links:
 
   - link:
       icon: ""
-      text: "<img src='./images/ball.webp' alt='' style='width: 24px; height: 24px; object-fit: contain; margin-right: 10px; vertical-align: middle;'> TORNEO DESCENTRALIZADO DE MENORES"
+      text: "<img src='./images/ball.webp' alt='' style='width: 24px; height: 24px; object-fit: contain; flex-shrink: 0;'><span>TORNEO DESCENTRALIZADO DE MENORES</span>"
       url: "https://www.facebook.com/share/1NADU6tVvJ/"
       alt: "TORNEO DESCENTRALIZADO DE MENORES"
       title: "TORNEO DESCENTRALIZADO DE MENORES"
@@ -46,7 +46,7 @@ links:
 
   - link:
       icon: ""
-      text: "<img src='./images/tiktok.webp' alt='' style='width: 24px; height: 24px; object-fit: contain; margin-right: 10px; vertical-align: middle;'> TIKTOK - LIGA PERUANA DE CAMPEONES"
+      text: "<img src='./images/tiktok.webp' alt='' style='width: 24px; height: 24px; object-fit: contain; flex-shrink: 0;'><span>TIKTOK - LIGA PERUANA DE CAMPEONES</span>"
       url: "https://www.tiktok.com/@liga.peruana.de.c?_r=1&_t=ZS-9BvJIBYQk5s"
       alt: "TIKTOK - LIGA PERUANA DE CAMPEONES"
       title: "TIKTOK - LIGA PERUANA DE CAMPEONES"
@@ -54,7 +54,7 @@ links:
 
   - link:
       icon: ""
-      text: "<img src='./images/tiktok.webp' alt='' style='width: 24px; height: 24px; object-fit: contain; margin-right: 10px; vertical-align: middle;'> TIKTOK - TORNEO DESCENTRALIZADO DE MENORES"
+      text: "<img src='./images/tiktok.webp' alt='' style='width: 24px; height: 24px; object-fit: contain; flex-shrink: 0;'><span>TIKTOK - TORNEO DESCENTRALIZADO DE MENORES</span>"
       url: "https://www.tiktok.com/@descentralizadodemenores?_r=1&_t=ZS-9BvJKM1BkrE"
       alt: "TIKTOK - TORNEO DESCENTRALIZADO DE MENORES"
       title: "TIKTOK - TORNEO DESCENTRALIZADO DE MENORES"
@@ -62,7 +62,7 @@ links:
 
   - link:
       icon: ""
-      text: "<img src='./images/ball.webp' alt='' style='width: 24px; height: 24px; object-fit: contain; margin-right: 10px; vertical-align: middle;'> TAD - TORNEOS Y ACADEMIAS DEPORTIVAS"
+      text: "<img src='./images/ball.webp' alt='' style='width: 24px; height: 24px; object-fit: contain; flex-shrink: 0;'><span>TAD - TORNEOS Y ACADEMIAS DEPORTIVAS</span>"
       url: "https://torneostad.pe/"
       alt: "TAD - TORNEOS Y ACADEMIAS DEPORTIVAS"
       title: "TAD - TORNEOS Y ACADEMIAS DEPORTIVAS"
