@@ -39,14 +39,16 @@ a {
 .container {
   width: 90%;
   max-width: 450px;
+  margin: 0 auto;
 }
 
 .profile-pic {
+  display: block;
+  margin: 0 auto 15px auto;
   width: 150px;
   height: 150px;
   border-radius: 50%;
   object-fit: contain;
-  margin-bottom: 15px;
   border: 2px solid black;
 }
 
@@ -54,6 +56,7 @@ a {
   font-size: 30px;
   font-weight: bold;
   margin: 10px 0;
+  text-align: center;
 }
 
 .description {
@@ -73,12 +76,15 @@ a {
 }
 
 .link-button {
-  display: inline-flex;
+  display: flex;
   align-items: center;
+  justify-content: center;
+  text-align: center;
+  width: 100%;
   gap: 10px;
   background-color: #f0f0f0;
   color: black;
-  padding: 15px;
+  padding: 15px 18px;
   border-radius: 8px;
   font-size: 18px;
   font-weight: 500;
