@@ -45,19 +45,21 @@ a {
   width: 150px;
   height: 150px;
   border-radius: 50%;
-  object-fit: cover;
+  object-fit: contain;
   margin-bottom: 15px;
   border: 2px solid black;
 }
 
 .name {
-  font-size: 28px;
+  font-size: 30px;
   font-weight: bold;
   margin: 10px 0;
 }
 
 .description {
-  font-size: 16px;
+  font-size: 19px;
+  font-weight: 500;
+  text-align: center;
   margin-bottom: 30px;
   line-height: 1.6;
   color: #555;
@@ -142,13 +144,7 @@ a {
   font-size: 12px;
 }
 
-/* Dark mode — auto-switches via system appearance.
-   Surfaces use elevated grays (not pure #000) so cards stay distinguishable
-   from the body and OLED panels don't band. Body text is #e6edf3 rather
-   than pure white for less eye-strain at long reading times. */
-/* Auto-switch dark via OS, unless `color_scheme: light` pinned in config.yml.
-   Each rule's selector is prefixed with :root:not(.scheme-light) so the
-   forced-light class neutralises the entire block. */
+/* Dark mode */
 @media (prefers-color-scheme: dark) {
   :root:not(.scheme-light) {
     --language-switcher-bg: #161b22;
@@ -171,7 +167,7 @@ a {
   :root:not(.scheme-light) .footer         { color: #7d8590; }
   :root:not(.scheme-light) .link-button-text { color: #7d8590; }
 }
-/* `color_scheme: dark` — force the same dark palette regardless of OS. */
+
 :root.scheme-dark {
   --language-switcher-bg: #161b22;
   --language-switcher-fg: #e6edf3;
@@ -192,6 +188,7 @@ a {
 :root.scheme-dark .icon-button    { color: #e6edf3; }
 :root.scheme-dark .footer         { color: #7d8590; }
 :root.scheme-dark .link-button-text { color: #7d8590; }
+
 /* "Latest" link variant — pinned highlight + truncated long titles */
 .link-button.link-latest {
   position: relative;
